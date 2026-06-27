@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ocean World</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:linear-gradient(135deg,#0077b6,#00b4d8,#90e0ef);
+    background-attachment:fixed;
+    font-family:Arial,sans-serif;
+}
+
+.navbar{
+    background:rgba(0,70,120,.9)!important;
+}
+
+.navbar-brand{
+    color:white!important;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white!important;
+}
+
+.nav-link:hover{
+    color:#ffd60a!important;
+}
+
+h4{
+    color:white;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.card{
+    border:none;
+    border-radius:18px;
+    overflow:hidden;
+    transition:.3s;
+    box-shadow:0 8px 18px rgba(0,0,0,.3);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card-img-top{
+    height:220px;
+    object-fit:cover;
+}
+
+.card-body{
+    background:white;
+}
+
+.btn{
+    border-radius:25px;
+}
+
+.spinner-border{
+    width:2.8rem;
+    height:2.8rem;
+    margin-right:10px;
+}
+
+.pagination{
+    justify-content:center;
+}
+
+.page-link{
+    margin:3px;
+    border-radius:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+
+<a class="navbar-brand" href="#">🌊 Ocean World</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link active" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Sea Animals</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Gallery</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+<div class="container mt-4">
+
+<!-- TOPIC 1 : SPINNERS -->
+
+<h4>Exploring the Ocean...</h4>
+
+<div class="spinner-border text-primary" role="status"></div>
+
+<div class="spinner-border text-warning" role="status"></div>
+
+<div class="spinner-border text-success" role="status"></div>
+
+<br><br>
+
+<!-- TOPIC 2 : CARDS -->
+
+<h4>Featured Sea Animals</h4>
+
+<div class="row">
+
+<!-- Dolphin -->
+<div class="col-md-4 mb-4">
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">🐬 Dolphin</h5>
+
+<p class="card-text">
+Dolphins are intelligent marine mammals known for their playful nature and communication.
+</p>
+
+<a href="#" class="btn btn-primary">Learn More</a>
+
+</div>
+
+</div>
+</div>
+
+<!-- Sea Turtle -->
+<div class="col-md-4 mb-4">
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=800&q=80"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">🐢 Sea Turtle</h5>
+
+<p class="card-text">
+Sea turtles travel thousands of kilometres and have lived for over 100 million years.
+</p>
+
+<a href="#" class="btn btn-success">Learn More</a>
+
+</div>
+
+</div>
+</div>
+
+<!-- Blue Whale -->
+<div class="col-md-4 mb-4">
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1524704796725-9fc3044a58b2?auto=format&fit=crop&w=800&q=80"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">🐋 Blue Whale</h5>
+
+<p class="card-text">
+The blue whale is the largest animal on Earth and lives in oceans around the world.
+</p>
+
+<a href="#" class="btn btn-info text-white">Learn More</a>
+
+</div>
+
+</div>
+</div>
+
+<!-- Shark -->
+<div class="col-md-4 mb-4">
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?auto=format&fit=crop&w=800&q=80"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">🦈 Shark</h5>
+
+<p class="card-text">
+Sharks are powerful predators that help maintain the balance of ocean ecosystems.
+</p>
+
+<a href="#" class="btn btn-danger">Learn More</a>
+
+</div>
+
+</div>
+</div>
+
+<!-- Jellyfish -->
+<div class="col-md-4 mb-4">
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1540206395-68808572332f?auto=format&fit=crop&w=800&q=80"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">🪼 Jellyfish</h5>
+
+<p class="card-text">
+Jellyfish have floated through Earth's oceans for hundreds of millions of years.
+</p>
+
+<a href="#" class="btn btn-warning">Learn More</a>
+
+</div>
+
+</div>
+</div>
+
+<!-- Octopus -->
+<div class="col-md-4 mb-4">
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1551244072-5d12893278ab?auto=format&fit=crop&w=800&q=80"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">🐙 Octopus</h5>
+
+<p class="card-text">
+Octopuses have three hearts, blue blood and amazing camouflage abilities.
+</p>
+
+<a href="#" class="btn btn-dark">Learn More</a>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+<!-- TOPIC 3 : PAGINATION -->
+
+<h4>Browse More Sea Animals</h4>
+
+<ul class="pagination">
+
+<li class="page-item">
+<a class="page-link" href="#">Previous</a>
+</li>
+
+<li class="page-item active">
+<a class="page-link" href="#">1</a>
+</li>
+
+<li class="page-item">
+<a class="page-link" href="#">2</a>
+</li>
+
+<li class="page-item">
+<a class="page-link" href="#">3</a>
+</li>
+
+<li class="page-item">
+<a class="page-link" href="#">Next</a>
+</li>
+
+</ul>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+```
